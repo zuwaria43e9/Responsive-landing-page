@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaFlow | Smart Workspace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">Nova<span>Flow</span></a>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#cta">Pricing</a>
+        <button class="btn btn-primary open-modal">Get Started</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-content reveal">
+        <span class="badge">✨ Version 2.0 is Live</span>
+        <h1>Organize your work, amplify your focus.</h1>
+        <p>
+          NovaFlow brings tasks, docs, and AI automation into one lightning-fast
+          workspace built for modern creators and developers.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary open-modal">Start Free Trial</button>
+          <a href="#features" class="btn btn-outline">Explore Features</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (Responsive Grid) -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Built for Speed & Clarity</h2>
+          <p>Everything you need to ship projects faster without the clutter.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="card reveal">
+            <div class="icon">⚡</div>
+            <h3>Instant Sync</h3>
+            <p>Real-time updates across desktop and mobile with zero lag.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">🎯</div>
+            <h3>Smart Prioritization</h3>
+            <p>Automatically surface your highest-impact tasks every morning.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon">🔒</div>
+            <h3>Privacy First</h3>
+            <p>End-to-end encryption keeps your notes and workflows secure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section id="cta" class="cta-section">
+      <div class="container cta-box reveal">
+        <h2>Ready to upgrade your daily workflow?</h2>
+        <p>Join 10,000+ builders shipping their best work with NovaFlow.</p>
+        <button class="btn btn-light open-modal">Create Free Account</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 NovaFlow Inc. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Signup Modal -->
+  <div class="modal-overlay" id="signupModal">
+    <div class="modal">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <h3>Start Your Free Trial</h3>
+      <p>Enter your email to get instant access.</p>
+      <form id="signupForm">
+        <input type="email" id="emailInput" placeholder="you@example.com" required />
+        <button type="submit" class="btn btn-primary full-width">Continue</button>
+      </form>
+      <p class="form-feedback" id="formFeedback"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
